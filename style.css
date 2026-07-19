@@ -66,3 +66,25 @@ section {
     width: 40px;
     height: 40px;
 }
+
+.btn {
+    background-color: var(--main-color);
+    color: white;
+    padding: 1rem 3rem;
+    border-radius: 2px;
+    font-size: 1.7rem;
+    cursor: pointer;
+    margin-top: 1rem;
+}
+
+.home-container {
+    background: url("img/home-img.jpg");
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.content {
+    
+}
